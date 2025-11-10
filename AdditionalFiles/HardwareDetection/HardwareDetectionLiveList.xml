@@ -1,0 +1,8 @@
+<OnlineDevices>
+  <OnlineDevice VendorID="2A" DeviceID="501" TypeID="2A0501" DeviceType="SINAMICS S">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>drivexaunitxb15620</NameOfStation>
+    <MacAddress>00-1F-F8-1E-F2-EE</MacAddress>
+    <IPAddress>192.168.0.2</IPAddress>
+  </OnlineDevice>
+</OnlineDevices>
